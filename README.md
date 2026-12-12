@@ -93,7 +93,7 @@ See the [Skills User Guide](https://open-jarvis.github.io/OpenJarvis/user-guide/
 
 ### Built-in Agents
 
-OpenJarvis ships with eight built-in agents across three execution modes (on-demand, scheduled, continuous):
+Ultron 2.0 ships with eight built-in agents across three execution modes (on-demand, scheduled, continuous):
 
 | Agent | Type | What it does |
 |-------|------|-------------|
@@ -108,34 +108,31 @@ OpenJarvis ships with eight built-in agents across three execution modes (on-dem
 
 See the [User Guide](https://open-jarvis.github.io/OpenJarvis/user-guide/morning-digest/) and [Tutorials](https://open-jarvis.github.io/OpenJarvis/tutorials/) for detailed setup instructions.
 
-Full documentation — including Docker deployment, cloud engines, development setup, and tutorials — at **[open-jarvis.github.io/OpenJarvis](https://open-jarvis.github.io/OpenJarvis/)**.
+Upstream OpenJarvis architecture documentation — including Docker deployment, cloud engines, development setup, and tutorials — is available at **[open-jarvis.github.io/OpenJarvis](https://open-jarvis.github.io/OpenJarvis/)**.
 
-## Community
+## Links & Community
 
-- **GitHub:** [github.com/open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
-- **Discord:** [discord.gg/CMVBmDQ5Fj](https://discord.gg/CMVBmDQ5Fj)
-- **X / Twitter:** [@OpenJarvisAI](https://x.com/OpenJarvisAI)
-- **Docs:** [open-jarvis.github.io/OpenJarvis](https://open-jarvis.github.io/OpenJarvis/)
+- **Ultron 2.0 Repository:** [github.com/kanishkabuilds17/ultron-2.0](https://github.com/kanishkabuilds17/ultron-2.0)
+- **Deftly Solutions:** [deftlysolutions.in](https://www.deftlysolutions.in)
+- **Upstream OpenJarvis:** [github.com/open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
 
 ## Contributing
 
-We welcome contributions! See the [Contributing Guide](CONTRIBUTING.md) for incentives, contribution types, and the PR process.
+We welcome contributions! See the [Contributing Guide](CONTRIBUTING.md) for guidelines and the development workflow.
 
 Quick start for contributors:
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd ultron-2.0
 uv sync --extra dev
 uv run pre-commit install
 uv run pytest tests/ -v
 ```
 
-Browse the [Roadmap](https://open-jarvis.github.io/OpenJarvis/development/roadmap/) for areas where help is needed. Comment **"take"** on any issue to get auto-assigned.
-
 ## About
 
-OpenJarvis is part of [Intelligence Per Watt](https://www.intelligence-per-watt.ai/), a research initiative studying the intelligence efficiency of AI systems. The project is developed at [Hazy Research](https://hazyresearch.stanford.edu/) and the [Scaling Intelligence Lab](https://scalingintelligence.stanford.edu/) at [Stanford SAIL](https://ai.stanford.edu/).
+**Ultron 2.0** is maintained by **Deftly Solutions** and builds upon the Apache-2.0 OpenJarvis local-first AI architecture from [Intelligence Per Watt](https://www.intelligence-per-watt.ai/), developed at [Hazy Research](https://hazyresearch.stanford.edu/) and the [Scaling Intelligence Lab](https://scalingintelligence.stanford.edu/) at [Stanford SAIL](https://ai.stanford.edu/).
 
 ## Sponsors
 
