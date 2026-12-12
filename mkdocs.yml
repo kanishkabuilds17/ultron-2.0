@@ -1,12 +1,12 @@
-site_name: OpenJarvis
+site_name: Ultron 2.0
 site_url: https://open-jarvis.github.io/OpenJarvis/
-site_description: Personal AI, On Personal Devices
-site_author: OpenJarvis Contributors
+site_description: Personal AI, On Personal Devices — Made by Deftly Solutions
+site_author: Deftly Solutions
 repo_url: https://github.com/open-jarvis/OpenJarvis
-repo_name: open-jarvis/OpenJarvis
+repo_name: ultron-2.0
 edit_uri: edit/main/docs/
 
-copyright: Copyright &copy; 2026 OpenJarvis Contributors
+copyright: Copyright &copy; 2026 Deftly Solutions (based on OpenJarvis, Apache-2.0)
 
 theme:
   name: material

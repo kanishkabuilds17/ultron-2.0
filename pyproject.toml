@@ -3,9 +3,9 @@ requires = ["hatchling", "hatch-vcs"]
 build-backend = "hatchling.build"
 
 [project]
-name = "OpenJarvis"
+name = "ultron-2.0"
 dynamic = ["version"]
-description = "OpenJarvis — modular AI assistant backend with composable intelligence primitives"
+description = "Ultron 2.0 — modular AI assistant backend with composable intelligence primitives, made by Deftly Solutions"
 readme = "README.md"
 # Upper bound: numpy 2.2.x (pinned transitively via datasets/pandas) ships no
 # cp314 Windows wheel, so under Python 3.14 uv would compile numpy from source
@@ -14,7 +14,7 @@ readme = "README.md"
 requires-python = ">=3.11,<3.14"
 license = {text = "Apache-2.0"}
 authors = [
-    {name = "Open Jarvis Contributors"},
+    {name = "Deftly Solutions"},
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -218,6 +218,7 @@ Repository = "https://github.com/open-jarvis/OpenJarvis"
 Issues = "https://github.com/open-jarvis/OpenJarvis/issues"
 
 [project.scripts]
+ultron = "openjarvis.cli:main"
 jarvis = "openjarvis.cli:main"
 openjarvis-eval = "openjarvis.evals.cli:main"
 
