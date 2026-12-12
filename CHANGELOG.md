@@ -1,10 +1,16 @@
 # Changelog
 
-All notable changes to OpenJarvis are documented in this file.
+All notable changes to **Ultron 2.0** (by Deftly Solutions, built on the Apache-2.0 OpenJarvis local-first AI architecture) are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
+
+## [2.0.0] - 2026-12-12
+
+### Added
+- Rebranded platform identity to **Ultron 2.0** by **Deftly Solutions** across CLI metadata, desktop configuration, frontend HUD, and MkDocs setup.
+- Updated web PWA manifest, API error messaging, setup flows, and connector guides for Ultron 2.0.
 
 ## [Unreleased]
 
