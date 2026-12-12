@@ -1,6 +1,6 @@
-# Contributing to OpenJarvis
+# Contributing to Ultron 2.0
 
-Thank you for your interest in contributing to OpenJarvis! This guide covers everything you need to know — from why to contribute, to how to submit your first pull request.
+Thank you for your interest in contributing to **Ultron 2.0** (by Deftly Solutions, based on the Apache-2.0 OpenJarvis local-first AI framework)! This guide covers how to contribute and submit pull requests.
 
 ---
 

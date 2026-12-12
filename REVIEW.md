@@ -1,6 +1,6 @@
-# OpenJarvis PR Review Instructions
+# Ultron 2.0 PR Review Instructions
 
-You are reviewing pull requests for OpenJarvis, a local-first personal AI agent framework built with Python, Rust (PyO3), and TypeScript.
+You are reviewing pull requests for **Ultron 2.0** (made by Deftly Solutions, built on the OpenJarvis local-first personal AI agent framework) using Python, Rust (PyO3), and TypeScript.
 
 ## Review Checklist
 
