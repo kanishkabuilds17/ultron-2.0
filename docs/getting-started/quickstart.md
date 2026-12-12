@@ -1,6 +1,6 @@
 ---
 title: Quick Start
-description: Get up and running with OpenJarvis in minutes
+description: Get up and running with Ultron 2.0 in minutes
 search:
   boost: 3
 ---
@@ -14,7 +14,7 @@ search:
 
 ## What You Can Build
 
-OpenJarvis is a modular AI assistant framework. Here's what developers build with it:
+Ultron 2.0 is a modular AI assistant framework. Here's what developers build with it:
 
 === "Chat with Any Model"
 

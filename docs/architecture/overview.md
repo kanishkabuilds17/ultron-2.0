@@ -1,13 +1,13 @@
 ---
 title: Architecture Overview
-description: The five-primitive architecture behind OpenJarvis — Intelligence, Engine, Agents, Tools, and Learning
+description: The five-primitive architecture behind Ultron 2.0 — Intelligence, Engine, Agents, Tools, and Learning
 search:
   boost: 2
 ---
 
 # Architecture Overview
 
-OpenJarvis is a research framework for studying on-device AI systems. Its architecture is organized around **five core abstractions** -- Intelligence, Engine, Agentic Logic, Memory, and Learning -- that work together through trace-driven feedback.
+Ultron 2.0 builds on the Apache-2.0 OpenJarvis framework for on-device AI systems. Its architecture is organized around **five core abstractions** -- Intelligence, Engine, Agentic Logic, Memory, and Learning -- that work together through trace-driven feedback.
 
 ![OpenJarvis Architecture](../assets/OpenJarvis_Architecture.png)
 
