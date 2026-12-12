@@ -25,9 +25,9 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'OpenJarvis',
-        short_name: 'Jarvis',
-        description: 'On-device AI assistant',
+        name: 'Ultron 2.0',
+        short_name: 'Ultron',
+        description: 'On-device personal AI assistant by Deftly Solutions',
         theme_color: '#161618',
         background_color: '#161618',
         display: 'standalone',
