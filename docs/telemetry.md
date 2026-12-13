@@ -1,6 +1,6 @@
 # Telemetry
 
-OpenJarvis offers **optional external usage analytics** so the team can
+Ultron 2.0 offers **optional external usage analytics** so the team can
 see where the product breaks, what features people actually use, and
 how to make it better. This page documents exactly what is and isn't
 collected, where the data goes, and how to enable or disable it.
@@ -136,7 +136,7 @@ recording are disabled. Installer beacons use fixed fields assembled separately.
 ## Where the data goes
 
 - The default runtime and Bash installer endpoint is
-  `https://34.231.106.201.sslip.io`, configured for the OpenJarvis team's
+  `https://34.231.106.201.sslip.io`, configured for the Ultron 2.0 team's
   PostHog project.
 - Runtime deployments can override `[analytics] host`; installer deployments
   can override `OPENJARVIS_ANALYTICS_HOST`. A configured endpoint alone does
@@ -181,5 +181,5 @@ previous UUID remain on the receiving service until deleted there.
   `[analytics]`) in `config.toml`.
 - The leaderboard / contest opt-in (`OptInModal.tsx`) is a separate,
   voluntary feature that publicly shares your energy and savings on
-  the OpenJarvis leaderboard. It is **not** the same as analytics and
+  the Ultron 2.0 leaderboard. It is **not** the same as analytics and
   requires explicit opt-in with a display name and email.
