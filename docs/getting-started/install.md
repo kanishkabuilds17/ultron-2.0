@@ -64,7 +64,7 @@ flag applies to the new PowerShell process. Group Policy still takes precedence.
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-Both scripts fetch OpenJarvis source at install time. If tools are missing,
+Both scripts fetch Ultron 2.0 source at install time. If tools are missing,
 the Bash script can download uv, Ollama, and Rust installers. On Windows, the
 script can download the uv installer and `OllamaSetup.exe`, and use `winget` to
 install Python or Git. Reviewing the saved script only covers the initial
@@ -76,7 +76,7 @@ download. See [What the installer does](#what-the-installer-does) and the
 | Phase | Step | Where |
 |---|---|---|
 | Foreground | Install `uv` (Python package manager) | `~/.cargo/bin/` or `~/.local/bin/` |
-| Foreground | Clone OpenJarvis repo | `~/.openjarvis/src/` |
+| Foreground | Clone Ultron 2.0 repo | `~/.openjarvis/src/` |
 | Foreground | Create Python 3.11 venv | `~/.openjarvis/.venv/` |
 | Foreground | `uv pip install -e .` (editable install) | venv |
 | Foreground | Install Ollama | system default |
@@ -126,7 +126,7 @@ Local-first remains the default when no key is in env. Precedence is OpenRouter 
 | Variable | Default | Purpose |
 |---|---|---|
 | `OPENJARVIS_HOME` | `$HOME/.openjarvis` | Install location. |
-| `OPENJARVIS_REPO_URL` | `https://github.com/open-jarvis/OpenJarvis.git` | Source repo for the clone step. |
+| `OPENJARVIS_REPO_URL` | `https://github.com/kanishkabuilds17/ultron-2.0.git` | Source repo for the clone step. |
 
 ## Uninstall
 
@@ -143,7 +143,7 @@ jarvis self-update
 ```
 
 Fetches release-tag history, pulls the latest source with a fast-forward-only
-update, and rebuilds OpenJarvis in the Python environment that launched Jarvis.
+update, and rebuilds Ultron 2.0 in the Python environment that launched Jarvis.
 Previously installed extras are preserved. Older shallow installs are repaired
 automatically so `jarvis --version` reports a version derived from release tags.
 
