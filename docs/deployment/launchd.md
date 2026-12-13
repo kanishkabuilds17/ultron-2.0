@@ -1,13 +1,13 @@
 # launchd Service (macOS)
 
-OpenJarvis includes a launchd property list (plist) for running the API server as a background service on macOS. This provides automatic startup at login, automatic restart if the process exits, and log capture.
+Ultron 2.0 includes a launchd property list (plist) for running the API server as a background service on macOS. This provides automatic startup at login, automatic restart if the process exits, and log capture.
 
 ## Prerequisites
 
-Before installing the service, ensure that OpenJarvis is installed and the `jarvis` command is available at `/usr/local/bin/jarvis`. If you installed via `uv` or `pip` with a different prefix, adjust the path in the plist accordingly.
+Before installing the service, ensure that Ultron 2.0 is installed and the `jarvis` command is available at `/usr/local/bin/jarvis`. If you installed via `uv` or `pip` with a different prefix, adjust the path in the plist accordingly.
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git && cd OpenJarvis && uv sync --extra server
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git && cd Ultron 2.0 && uv sync --extra server
 which jarvis  # Verify the installation path
 ```
 
@@ -245,7 +245,7 @@ launchctl load ~/Library/LaunchAgents/com.openjarvis.plist
 
 ## System-Wide Installation
 
-The instructions above install the service as a **user agent** (runs only when you are logged in). To run OpenJarvis as a system-wide daemon that starts at boot regardless of user login:
+The instructions above install the service as a **user agent** (runs only when you are logged in). To run Ultron 2.0 as a system-wide daemon that starts at boot regardless of user login:
 
 1. Copy the plist to `/Library/LaunchDaemons/` (requires `sudo`).
 2. Set the file ownership to `root:wheel`.
