@@ -18,8 +18,8 @@ contribute code to OpenJarvis.
 ### Clone and Install
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 uv sync --extra dev
 ```
 
@@ -54,7 +54,7 @@ uv run jarvis --help      # Show all subcommands
 
 ## Running Tests
 
-OpenJarvis uses [pytest](https://docs.pytest.org/) with approximately 1,000+
+Ultron 2.0 uses [pytest](https://docs.pytest.org/) with approximately 1,000+
 tests organized by module.
 
 ### Full Test Suite
@@ -125,7 +125,7 @@ uv run pytest tests/ -m "not cloud" -v   # Skip cloud tests
 
 ## Linting
 
-OpenJarvis uses [Ruff](https://docs.astral.sh/ruff/) for linting, configured
+Ultron 2.0 uses [Ruff](https://docs.astral.sh/ruff/) for linting, configured
 in `pyproject.toml`:
 
 ```bash
