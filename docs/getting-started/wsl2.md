@@ -1,6 +1,6 @@
 # WSL2 Install
 
-OpenJarvis on Windows installs two ways: **WSL2** (this page — the
+Ultron 2.0 on Windows installs two ways: **WSL2** (this page — the
 recommended path; identical to native Linux) or **[native Windows
 (advanced)](windows-native.md)** (Phase-1; PowerShell installer, no
 WSL2 / no Docker). Pick WSL2 for the smoothest experience.
@@ -15,7 +15,7 @@ wsl --install
 
 Then open the Ubuntu (or Debian) shell that gets installed.
 
-## Install OpenJarvis
+## Install Ultron 2.0
 
 ```bash
 curl -fsSL https://open-jarvis.github.io/OpenJarvis/install.sh | bash
