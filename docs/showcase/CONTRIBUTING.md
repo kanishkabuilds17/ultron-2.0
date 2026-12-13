@@ -1,11 +1,11 @@
 ---
 title: Contributing a Showcase Entry
-description: How to add your setup to the OpenJarvis Showcase
+description: How to add your setup to the Ultron 2.0 Showcase
 ---
 
 # Contributing a Showcase Entry
 
-The Showcase exists for one reason: to help a confused, curious, *non-technical* reader figure out whether OpenJarvis is worth their weekend. That goal sets every editorial choice on this page.
+The Showcase exists for one reason: to help a confused, curious, *non-technical* reader figure out whether Ultron 2.0 is worth their weekend. That goal sets every editorial choice on this page.
 
 ## The format
 
@@ -97,7 +97,7 @@ If there isn't a relevant tutorial yet, link to the closest [User Guide](../user
 
 ## Where this goes after merge
 
-Hannah and the docs team post merged showcase entries to **`#config-showcase`** in [the OpenJarvis Discord](https://discord.gg/openjarvis). You'll get tagged in the post — you don't have to do it yourself.
+Hannah and the docs team post merged showcase entries to **`#config-showcase`** in [the Ultron 2.0 Discord](https://discord.gg/openjarvis). You'll get tagged in the post — you don't have to do it yourself.
 
 ## Questions, drafts, half-finished ideas
 
