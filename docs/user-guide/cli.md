@@ -1,11 +1,11 @@
 # CLI Reference
 
-OpenJarvis provides a command-line interface through the `jarvis` command. Built on [Click](https://click.palletsprojects.com/), it offers subcommands for querying models, managing memory, running benchmarks, and serving an OpenAI-compatible API.
+Ultron 2.0 provides a command-line interface through the `jarvis` command. Built on [Click](https://click.palletsprojects.com/), it offers subcommands for querying models, managing memory, running benchmarks, and serving an OpenAI-compatible API.
 
 ## Global Options
 
 ```bash
-jarvis --version   # Print the OpenJarvis version
+jarvis --version   # Print the Ultron 2.0 version
 jarvis --help      # Show top-level help with all subcommands
 ```
 
@@ -154,7 +154,7 @@ JARVIS_NUM_CTX=8192 jarvis ask --screen "What's on my screen?"
 ```
 
 !!! note "Keep vision on-device"
-    Images are sensitive. OpenJarvis prints a privacy warning before sending
+    Images are sensitive. Ultron 2.0 prints a privacy warning before sending
     an image to a non-local engine, so a screenshot never leaves your machine
     unnoticed. Use a local engine (e.g. `ollama` with `gemma3:4b`) to keep
     vision fully local.
@@ -255,7 +255,7 @@ jarvis model pull qwen3:8b
 
 ## `jarvis pearl`
 
-Access Pearl's native node, wallet, and RPC tools from the OpenJarvis CLI.
+Access Pearl's native node, wallet, and RPC tools from the Ultron 2.0 CLI.
 
 ```bash
 jarvis pearl doctor
@@ -268,7 +268,7 @@ jarvis pearl address
 All Pearl wrapper commands use the `jarvis pearl <command>` shape. The
 pass-through commands map to Pearl's native binaries:
 
-| OpenJarvis command | Pearl binary | Use |
+| Ultron 2.0 command | Pearl binary | Use |
 |--------------------|--------------|-----|
 | `jarvis pearl doctor` | n/a | Check whether `pearld`, `oyster`, and `prlctl` are discoverable |
 | `jarvis pearl node` | `pearld` | Run the Pearl full node |
