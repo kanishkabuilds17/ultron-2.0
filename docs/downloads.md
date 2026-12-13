@@ -1,23 +1,23 @@
 ---
 title: Downloads
-description: Download the OpenJarvis desktop app, browser app, CLI, or Python SDK
+description: Download the Ultron 2.0 desktop app, browser app, CLI, or Python SDK
 ---
 
 # Downloads
 
-OpenJarvis runs entirely on your hardware. Choose the interface that fits your workflow.
+Ultron 2.0 runs entirely on your hardware. Choose the interface that fits your workflow.
 
 ---
 
 ## Desktop App
 
-The desktop app is a native window for the OpenJarvis chat UI. All inference and backend
+The desktop app is a native window for the Ultron 2.0 chat UI. All inference and backend
 processing happens on your local machine — the app connects to the backend you start locally.
 
 !!! info "Backend required"
     Start the backend before opening the desktop app. The quickstart script handles everything:
     ```bash
-    git clone https://github.com/open-jarvis/OpenJarvis.git && cd OpenJarvis
+    git clone https://github.com/kanishkabuilds17/ultron-2.0.git && cd Ultron 2.0
     ./scripts/quickstart.sh
     ```
 
@@ -38,7 +38,7 @@ processing happens on your local machine — the app connects to the backend you
 ### macOS: "app is damaged" fix
 
 macOS Gatekeeper quarantines apps downloaded from the internet that aren't notarized
-by Apple. If you see **"OpenJarvis is damaged and can't be opened"**, run this in
+by Apple. If you see **"Ultron 2.0 is damaged and can't be opened"**, run this in
 Terminal to clear the quarantine flag:
 
 ```bash
@@ -70,7 +70,7 @@ The backend (Ollama, Python API server, inference) runs separately on your machi
 ### Build from source
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
 cd OpenJarvis/desktop
 npm install
 npm run tauri build
@@ -88,8 +88,8 @@ your machine and the frontend connects via `localhost`.
 ### One-command setup
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 ./scripts/quickstart.sh
 ```
 
@@ -108,8 +108,8 @@ If you prefer to run each step yourself:
 === "Step 1: Clone and install"
 
     ```bash
-    git clone https://github.com/open-jarvis/OpenJarvis.git
-    cd OpenJarvis
+    git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+    cd Ultron 2.0
     uv sync --extra desktop
     cd frontend && npm install && cd ..
     ```
@@ -149,14 +149,14 @@ Then open [http://localhost:5173](http://localhost:5173).
 
 ## CLI
 
-The command-line interface is the fastest way to interact with OpenJarvis
+The command-line interface is the fastest way to interact with Ultron 2.0
 programmatically. Every feature is accessible from the terminal.
 
 ### Install
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 uv sync
 ```
 
@@ -203,8 +203,8 @@ For programmatic access, the `Jarvis` class provides a high-level sync API.
 ### Install
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 uv sync
 ```
 
