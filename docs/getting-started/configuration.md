@@ -1,11 +1,11 @@
 ---
 title: Configuration
-description: Complete reference for OpenJarvis configuration
+description: Complete reference for Ultron 2.0 configuration
 ---
 
 # Configuration
 
-OpenJarvis uses a TOML configuration file to control engine selection, model identity, memory backends, agent behavior, and more. This page is the complete reference for every configuration option, organized by primitive.
+Ultron 2.0 uses a TOML configuration file to control engine selection, model identity, memory backends, agent behavior, and more. This page is the complete reference for every configuration option, organized by primitive.
 
 ## Config File Location
 
@@ -15,11 +15,11 @@ The configuration file lives at:
 ~/.openjarvis/config.toml
 ```
 
-OpenJarvis creates the `~/.openjarvis/` directory and populates it with a default config when you run `jarvis init`.
+Ultron 2.0 creates the `~/.openjarvis/` directory and populates it with a default config when you run `jarvis init`.
 
-## Relocating the OpenJarvis directory
+## Relocating the Ultron 2.0 directory
 
-OpenJarvis keeps **all** of its state — config, databases, caches, logs,
+Ultron 2.0 keeps **all** of its state — config, databases, caches, logs,
 credentials, skills, recipes, connectors — under a **single root** so it never
 clutters your home directory beyond one folder. By default that root is
 `~/.openjarvis`, but you can move it.
@@ -50,7 +50,7 @@ jarvis config path
 !!! note "Migration"
     Because the default is unchanged, **no data migration is required** for
     existing installs. If you set `OPENJARVIS_HOME` (or `XDG_DATA_HOME`) on a
-    machine that already has data in `~/.openjarvis`, OpenJarvis will look in
+    machine that already has data in `~/.openjarvis`, Ultron 2.0 will look in
     the new location and not see your old data — move it yourself if you want
     to keep it: `mv ~/.openjarvis "$OPENJARVIS_HOME"`.
 
@@ -142,7 +142,7 @@ host = "http://localhost:30000"
 | `binary_path` | string | `""` | Path to the llama.cpp binary, if not on `$PATH`. |
 
 !!! tip "Engine fallback"
-    If the configured default engine is unreachable, OpenJarvis automatically probes all registered engines and falls back to any healthy one.
+    If the configured default engine is unreachable, Ultron 2.0 automatically probes all registered engines and falls back to any healthy one.
 
 !!! note "Backward compatibility"
     The old flat field names (`ollama_host`, `vllm_host`, `llamacpp_host`, `llamacpp_path`, `sglang_host`) are still accepted as backward-compatible properties. New configurations should use the nested sub-section format.
@@ -193,7 +193,7 @@ max_tokens = 1024
 | `repetition_penalty` | float | `1.0` | Penalize repeated tokens. Values > 1 reduce repetition. |
 | `stop_sequences` | string | `""` | Comma-separated stop strings. Generation halts when any stop string is produced. |
 
-When both `default_model` and `fallback_model` are empty, OpenJarvis uses the configured router policy (see `[learning]`) to select a model from those available on the active engine.
+When both `default_model` and `fallback_model` are empty, Ultron 2.0 uses the configured router policy (see `[learning]`) to select a model from those available on the active engine.
 
 ### Engine Selection Priority
 
@@ -681,7 +681,7 @@ enforce_tool_confirmation = true
 
 ## Hardware Auto-Detection
 
-When you run `jarvis init`, OpenJarvis probes your system to detect available hardware. The detection runs in this order:
+When you run `jarvis init`, Ultron 2.0 probes your system to detect available hardware. The detection runs in this order:
 
 ### GPU Detection
 
@@ -1102,7 +1102,7 @@ The `default_tools` name still works via a backward-compatible property.
 
 ## Programmatic Configuration
 
-You can configure OpenJarvis entirely from Python without a TOML file:
+You can configure Ultron 2.0 entirely from Python without a TOML file:
 
 ```python
 from openjarvis import Jarvis
@@ -1155,12 +1155,12 @@ j = Jarvis(config_path="/path/to/my-config.toml")
 
 ## Environment Variables
 
-OpenJarvis respects the following environment variables:
+Ultron 2.0 respects the following environment variables:
 
 | Variable | Description |
 |----------|-------------|
 | `OPENAI_API_KEY` | API key for OpenAI cloud inference. Required for the `cloud` engine with OpenAI models. |
-| `ELEVENLABS_API_KEY` | API key for ElevenLabs cloud text-to-speech. Keep this in the environment of the OpenJarvis process. |
+| `ELEVENLABS_API_KEY` | API key for ElevenLabs cloud text-to-speech. Keep this in the environment of the Ultron 2.0 process. |
 | `ELEVENLABS_VOICE_ID` | Optional voice ID for ElevenLabs synthesis when no voice ID is supplied. The built-in default is Eldrin (`6WwXjDDEMyNmFG95zycZ`). |
 | `ELEVENLABS_MODEL` | Optional ElevenLabs model override. Defaults to `eleven_multilingual_v2`. |
 | `ANTHROPIC_API_KEY` | API key for Anthropic cloud inference. Required for the `cloud` engine with Claude models. |
