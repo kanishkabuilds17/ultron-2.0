@@ -1,6 +1,6 @@
 # Simple Chat
 
-A lightweight conversational AI with no tools and no agent overhead. This is the simplest possible OpenJarvis setup: just Ollama and a local model. Ideal for general-purpose chat, Q&A, brainstorming, and getting started quickly.
+A lightweight conversational AI with no tools and no agent overhead. This is the simplest possible Ultron 2.0 setup: just Ollama and a local model. Ideal for general-purpose chat, Q&A, brainstorming, and getting started quickly.
 
 ## Quickstart (3 minutes)
 
@@ -11,11 +11,11 @@ A lightweight conversational AI with no tools and no agent overhead. This is the
 ollama pull qwen3.5:4b
 ```
 
-### 2. Install and initialize OpenJarvis
+### 2. Install and initialize Ultron 2.0
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 uv sync
 jarvis init --preset chat-simple --force
 ```
