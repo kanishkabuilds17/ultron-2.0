@@ -126,7 +126,7 @@ and Calendar all stay locked, and no config key will change that.
 Grant Full Disk Access to whichever process hosts the backend. Child processes
 inherit it:
 
-| How you run OpenJarvis | Grant access to |
+| How you run Ultron 2.0 | Grant access to |
 |------------------------|-----------------|
 | CLI (`jarvis ask`, `jarvis chat`) | Your terminal (Terminal, iTerm, Warp) |
 | Desktop app | `OpenJarvis.app`, which spawns `jarvis serve` beneath it |
@@ -161,7 +161,7 @@ touch it.
 
 ## What you can't do
 
-There's no computer use. OpenJarvis can't see your screen, move the pointer or
+There's no computer use. Ultron 2.0 can't see your screen, move the pointer or
 send keystrokes. No tool for it is registered and no input automation library
 appears anywhere in the codebase, so granting Accessibility or Screen Recording
 buys you nothing on its own.
@@ -209,4 +209,4 @@ For anything untrusted, reach for `docker_shell_exec` and
 - [Security](security.md) for scanners, the audit log and guardrails
 - [Tools](tools.md) for the full registry
 - [Code Assistant](code-assistant.md) for a narrower shell-enabled setup
-- [External MCP Servers](mcp-external-servers.md) for capabilities OpenJarvis doesn't ship
+- [External MCP Servers](mcp-external-servers.md) for capabilities Ultron 2.0 doesn't ship
