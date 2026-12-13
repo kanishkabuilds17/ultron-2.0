@@ -7,8 +7,8 @@ An orchestrator agent with code execution, file I/O, and shell access. It can wr
 ### 1. Install and initialize
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 uv sync --extra dev
 jarvis init --preset code-assistant --force
 ```
