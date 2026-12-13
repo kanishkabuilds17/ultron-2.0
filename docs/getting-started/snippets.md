@@ -1,11 +1,11 @@
 ---
 title: Code Snippets
-description: Copy-paste patterns for common OpenJarvis tasks
+description: Copy-paste patterns for common Ultron 2.0 tasks
 ---
 
 # Code Snippets
 
-Ready-to-use patterns for the most common OpenJarvis tasks. Each snippet is self-contained and copy-pasteable.
+Ready-to-use patterns for the most common Ultron 2.0 tasks. Each snippet is self-contained and copy-pasteable.
 
 ## Ask a Question (3 lines)
 
