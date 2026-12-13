@@ -1,13 +1,13 @@
 ---
 title: Installation
-description: Get OpenJarvis running — browser app, desktop app, CLI, or Python SDK
+description: Get Ultron 2.0 running — browser app, desktop app, CLI, or Python SDK
 search:
   boost: 3
 ---
 
 # Installation
 
-OpenJarvis runs entirely on your hardware. Choose the interface that fits your workflow.
+Ultron 2.0 runs entirely on your hardware. Choose the interface that fits your workflow.
 
 ---
 
@@ -19,8 +19,8 @@ your machine and the frontend connects via `localhost`.
 ### One-command setup
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 ./scripts/quickstart.sh
 ```
 
@@ -39,8 +39,8 @@ If you prefer to run each step yourself:
 === "Step 1: Clone and install"
 
     ```bash
-    git clone https://github.com/open-jarvis/OpenJarvis.git
-    cd OpenJarvis
+    git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+    cd Ultron 2.0
     uv sync --extra desktop
     uv run maturin develop -m rust/crates/openjarvis-python/Cargo.toml
     cd frontend && npm install && cd ..
@@ -77,7 +77,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 
 ## Desktop App
 
-The desktop app is a native window for the OpenJarvis chat UI. All inference and backend
+The desktop app is a native window for the Ultron 2.0 chat UI. All inference and backend
 processing happens on your local machine — the app connects to the backend you start locally.
 
 ### Setup
@@ -85,8 +85,8 @@ processing happens on your local machine — the app connects to the backend you
 **Step 1.** Start the backend (same as Browser App):
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 ./scripts/quickstart.sh
 ```
 
@@ -116,7 +116,7 @@ The app connects to `http://localhost:8000` automatically.
 ### Build from source
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
 cd OpenJarvis/desktop
 npm install
 npm run tauri build
@@ -128,14 +128,14 @@ The built installer will be in `frontend/src-tauri/target/release/bundle/`.
 
 ## CLI
 
-The command-line interface is the fastest way to interact with OpenJarvis
+The command-line interface is the fastest way to interact with Ultron 2.0
 programmatically. Every feature is accessible from the terminal.
 
 ### Install
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 uv sync
 uv run maturin develop -m rust/crates/openjarvis-python/Cargo.toml
 ```
@@ -178,8 +178,8 @@ For programmatic access, the `Jarvis` class provides a high-level sync API.
 ### Install
 
 ```bash
-git clone https://github.com/open-jarvis/OpenJarvis.git
-cd OpenJarvis
+git clone https://github.com/kanishkabuilds17/ultron-2.0.git
+cd Ultron 2.0
 uv sync
 uv run maturin develop -m rust/crates/openjarvis-python/Cargo.toml
 ```
@@ -237,7 +237,7 @@ See the [Python SDK guide](../user-guide/python-sdk.md) for the full API referen
 
 ## Hardware
 
-OpenJarvis has no special hardware requirements of its own — the CLI, server, and
+Ultron 2.0 has no special hardware requirements of its own — the CLI, server, and
 SDK run anywhere the software [Requirements](#requirements) below are met.
 `jarvis init` detects your CPU, RAM, and GPU, then recommends an inference engine
 and local model for the generated config. You can choose a different engine during
@@ -317,7 +317,7 @@ Memory is the real floor. With 4 GB of RAM or less and no GPU, usable memory
 is zero or less and no local model is recommended.
 
 !!! tip "Low-memory and headless machines"
-    You do not need a local model at all. Point OpenJarvis at a hosted API with the
+    You do not need a local model at all. Point Ultron 2.0 at a hosted API with the
     [cloud quick-path](install.md#cloud-quick-path) and the hardware tiers above
     stop applying.
 
@@ -353,7 +353,7 @@ environment and whichever inference engine you install.
 
 ## Optional Extras
 
-OpenJarvis uses optional extras to keep the base installation lightweight.
+Ultron 2.0 uses optional extras to keep the base installation lightweight.
 
 ### Inference Backends
 
@@ -363,7 +363,7 @@ OpenJarvis uses optional extras to keep the base installation lightweight.
 | `inference-google` | `uv sync --extra inference-google` | Google Gemini API |
 
 !!! note "Ollama, vLLM, and llama.cpp are HTTP-based"
-    These engines have no additional Python dependencies — OpenJarvis communicates over HTTP. You still need the engine software running on your machine.
+    These engines have no additional Python dependencies — Ultron 2.0 communicates over HTTP. You still need the engine software running on your machine.
 
 ### Memory Backends
 
@@ -393,7 +393,7 @@ uv sync --extra desktop --extra memory-faiss --extra inference-cloud
 
 ## Setting Up an Inference Backend
 
-OpenJarvis requires at least one inference backend. Choose the one that matches your hardware.
+Ultron 2.0 requires at least one inference backend. Choose the one that matches your hardware.
 
 ### Ollama (Recommended)
 
